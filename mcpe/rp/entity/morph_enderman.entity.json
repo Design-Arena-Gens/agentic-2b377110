@@ -1,0 +1,17 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "morph:enderman",
+      "materials": { "default": "entity" },
+      "textures": { "default": "textures/entity/enderman/enderman" },
+      "geometry": { "default": "geometry.enderman" },
+      "render_controllers": ["controller.render.default"],
+      "spawn_egg": {
+        "texture": "spawn_egg",
+        "base_color": "#161616",
+        "overlay_color": "#151515"
+      }
+    }
+  }
+}

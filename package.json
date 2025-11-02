@@ -1,0 +1,25 @@
+{
+  "name": "agentic-2b377110",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "node scripts/build-addon.js && next build",
+    "start": "next start -p 3000",
+    "build:addon": "node scripts/build-addon.js",
+    "deploy": "vercel deploy --prod --yes --token $VERCEL_TOKEN --name agentic-2b377110"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.12.12",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "archiver": "6.0.2",
+    "typescript": "5.6.3",
+    "vercel": "34.3.0"
+  }
+}

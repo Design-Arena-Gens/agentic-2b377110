@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.60",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "morph:bee",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": {"family": ["bee", "morph"]},
+      "minecraft:health": {"value": 10, "max": 10},
+      "minecraft:collision_box": {"width": 0.7, "height": 0.7},
+      "minecraft:movement": {"value": 0.12},
+      "minecraft:can_fly": {},
+      "minecraft:rideable": {
+        "seat_count": 1,
+        "seats": [{"position": [0, 0.5, 0], "min_rider_count": 1}],
+        "family_types": ["player"],
+        "pull_in_entities": true
+      },
+      "minecraft:input_ground_controlled": {},
+      "minecraft:physics": {},
+      "minecraft:pushable": {"is_pushable": false, "is_pushable_by_piston": false}
+    }
+  }
+}

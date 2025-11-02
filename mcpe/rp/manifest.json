@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Morph Addon RP",
+    "description": "Resource pack for Morph Addon",
+    "uuid": "e8e8b1f4-1c07-4f2f-9f2c-1b2a0e7fb3a1",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 60]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "9c8eae61-4ea7-4d53-9b23-ef31c1bb54d9",
+      "version": [1, 0, 0]
+    }
+  ]
+}
